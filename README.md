@@ -2,7 +2,7 @@
 
 Documentación técnica de despliegue híbrido GPU/CPU+RAM en Windows (`llama.cpp` build `b13048`, CUDA 12.4) para inferencia multimodal de contexto largo (`100k`) con razonamiento extendido (`xhigh`) y decodificación especulativa (`draft-mtp`).
 
-NOTA IMPORTANTE : Debido a que estaba apurado decidi interrumpir la evaluacion pero esto ya fue repetido anteriormente. La evaluacion real snteriormente tomo 23 minutos en generar 20 mil token
+NOTA IMPORTANTE : Debido a que estaba apurado decidi interrumpir la evaluacion pero esto ya fue repetido anteriormente. La evaluacion real snteriormente tomo 23 minutos en generar 20 mil token en un benchmark que hice antes 
 ---
 
 ## 1. Hardware, Telemetría y Consumo de Recursos
